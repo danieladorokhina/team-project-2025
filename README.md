@@ -33,12 +33,12 @@ The main goal is to demonstrate knowledge of system programming, file operations
 - if encrypted -> content is XOR-encoded  
 
 ## ASCII table
-┌────────────────┬─────────────────────────────┐
-│     File       │           Purpose           │
-├────────────────┼─────────────────────────────┤
-│ main.c         │ CLI parser, main function   │
-│ archiver.c     │ Create/Extract archive      │
-│ archiver.h     │ Archive structures & API    │
-│ xor_cipher.c   │ XOR encryption implementation│
-│ xor_cipher.h   │ XOR function declarations   │
-└────────────────┴─────────────────────────────┘
++--------------+---------------------------------------------+
+| File         | Purpose                                     |
++--------------+---------------------------------------------+
+| main.c       | CLI parser, main function                   |
+| archiver.c   | Create/Extract archive logic                |
+| archiver.h   | Archive structures & API                    |
+| xor_cipher.c | XOR encryption implementation               |
+| xor_cipher.h | XOR function declarations                   |
++--------------+---------------------------------------------+
