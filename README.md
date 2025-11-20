@@ -33,12 +33,5 @@ The main goal is to demonstrate knowledge of system programming, file operations
 - if encrypted -> content is XOR-encoded  
 
 ## ASCII table
-+--------------+---------------------------------------------+
-| File         | Purpose                                     |
-+--------------+---------------------------------------------+
-| main.c       | CLI parser, main function                   |
-| archiver.c   | Create/Extract archive logic                |
-| archiver.h   | Archive structures & API                    |
-| xor_cipher.c | XOR encryption implementation               |
-| xor_cipher.h | XOR function declarations                   |
-+--------------+---------------------------------------------+
+<img width="792" height="392" alt="image" src="https://github.com/user-attachments/assets/dbb0d9ae-fc20-4dd9-903a-9b0720bd75ff" />
+
